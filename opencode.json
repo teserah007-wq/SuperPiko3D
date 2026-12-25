@@ -1,0 +1,22 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "explabs/gpt-6.3-astra",
+  "provider": {
+    "explabs": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Experiential Labs",
+      "options": {
+        "baseURL": "https://api.experientiallabs.ai/v1",
+        "apiKey": "xpl_537a1b0822dc776c847abfaea8b7f8564a9fe211"
+      },
+      "models": {
+        "gpt-6.3-astra": {
+          "name": "GPT-6.3 Astra"
+        },
+        "claude-opus-5.5": {
+          "name": "Claude Opus 5.5"
+        }
+      }
+    }
+  }
+}

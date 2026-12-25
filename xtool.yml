@@ -1,0 +1,9 @@
+version: 1
+bundleID: com.example.SuperPiko3D
+buildConfig:
+  iosMinVersion: "15.0"
+  uiStyle: "colorful-3d-game"
+  tintColor: "#ff9500"
+  theme: "light"
+  appVersion: "1.0.0-beta.1"
+  buildNumber: "1"
